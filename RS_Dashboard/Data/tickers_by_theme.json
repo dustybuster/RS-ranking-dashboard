@@ -1,0 +1,5 @@
+{
+  "Semiconductors": ["NVDA", "AMD", "AVGO", "TSM", "INTC"],
+  "Uranium": ["CCJ", "UEC", "URNM", "NXE"],
+  "Battery Tech": ["ALB", "LTHM", "LIT", "QS"]
+}
